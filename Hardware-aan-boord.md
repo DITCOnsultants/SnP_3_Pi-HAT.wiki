@@ -11,7 +11,7 @@ Op een JST kabel zodat je hem zeker niet frituurt: de [BME280](BME280%20Sensor) 
 In de wereld van Hacking events zijn de zogenaamde "event badges" een wereld op zichzelf. Voor ieder zich respecterend event wordt er een badge ontwikkeld. Maar een event badge is geen echte event badge zonder een "shitty addon" header. Daarmee kan je allerlei "randapparatuur" op de badge aansluiten...
 
 Hieronder de originele beschrijving van deze "standaard"!
-![](https://github.com/detron/SnP_3_PiHAT/raw/master/images/standard1.png)
+![](https://github.com/DITCOnsultants/SnP_3_Pi-HAT/raw/master/images/standard1.png)
 
 Voor meer informatie zie ook de beschrijving op Hackaday: https://hackaday.com/2019/03/20/introducing-the-shitty-add-on-v1-69bis-standard/
 
@@ -31,7 +31,7 @@ Je hebt dus de I2C versie nodig!
 # MOSFET
 Om zelf solderen toch nog een beetje aan te moedigen hebben we wat extra componenten bijgeleverd. Het is hiermee mogelijk een MOSFET toe te voegen aan het bordje om zo bijvoorbeeld een 5V output te schakelen met meer vermogen.
 
-![](https://github.com/detron/SnP_3_PiHAT/raw/master/images/mosfet_schema.png)
+![](https://github.com/DITCOnsultants/SnP_3_Pi-HAT/raw/master/images/mosfet_schema.png)
 
 De meegeleverde MOSFET is een zogenaamde N-channel MOSFET. Dit betekend dat het te schakelen apparaat permanent aan de +5v hangt maar dat de GND of - wordt geschakeld door de MOSFET.
 
@@ -40,7 +40,7 @@ GPIO 0 en 1 zijn 'speciaal' en kan je niet zomaar gebruiken, pak bijvoorbeeld GP
 
 Vervolgens kan je in de datasheet van de MOSTFET opzoeken welke pinnen waar voor gebruikt moeten worden: https://datasheetspdf.com/pdf-file/729030/Alpha&OmegaSemiconductors/AOD482/1
 
-![](https://github.com/detron/SnP_3_PiHAT/raw/master/images/mosfet-pins.png)
+![](https://github.com/DITCOnsultants/SnP_3_Pi-HAT/raw/master/images/mosfet-pins.png)
 * Gate: Pin 1 - Dit is de pin die naar je Raspberry PI GPIO gaat via een weerstand
 * Drain: Pin 2 - Dit is een korte pin; de brede connector aan de bovenzijde is ook de drain. Dit wordt aangesloten op de - van het te schakelen apparaat
 * Source: Pin 3 - Deze gaat naar de GND van je Raspberry PI.
